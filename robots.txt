@@ -1,0 +1,7 @@
+User-agent: ExaSearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://tobmuc.github.io/my-portfolio/sitemap.xml
